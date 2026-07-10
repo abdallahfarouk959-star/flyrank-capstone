@@ -2,7 +2,7 @@
 
 ## Overview
 This is the main repository for my Front-end AI Engineering capstone project at FlyRank.
-
+**Status:** Early development – project scaffolding and documentation phase.
 ## Tech Stack
 - React.js
 - Next.js
